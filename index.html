@@ -23,14 +23,15 @@ li { margin: .4rem 0; } a { color: #0b57d0; overflow-wrap: anywhere; }
 <li>Most ads play only when you choose one for a reward. After some races, a full-screen ad can appear when you return to the main menu. The ad service itself runs in the background, so that an ad is ready.</li>
 <li>Online rooms and the scoreboard use Epic Online Services. Playing alone does not need them.</li>
 <li>If you open the scoreboard, your player name and your best times can be seen by everybody who plays the game.</li>
+<li>You can hide and report the names of other players. A report goes to a small server program of ours and is deleted after 90 days.</li>
 <li>Purchases are optional. Google Play handles the payment. A small server program of ours checks that a purchase is real.</li>
 </ul>
 
 <h2>2. Your progress: device, Google Play Games and Android backup</h2>
-<p><strong>On your device.</strong> Coins, cars, parts, colours, race times, stickers, tasks, settings and your chosen player name are saved in the private storage of the game. If you buy something, the game also saves a list of your purchases: the item, the coins received and a check code of the purchase, and for things you keep, also the purchase token (see section 6). Before saved progress from Google Play Games is joined with yours, a copy of the progress on the device is kept there too.</p>
+<p><strong>On your device.</strong> Coins, cars, parts, colours, race times, stickers, tasks, settings and your chosen player name are saved in the private storage of the game. If you buy something, the game also saves a list of your purchases: the item, the coins received and a check code of the purchase, and for things you keep, also the purchase token (see section 6). It also saves the list of players you have hidden (their random IDs or names) and the version of the rules for names you have accepted. Reports that could not be sent yet and the random number for reports (see section 7) are saved there too. They are not sent to Google Play Games, but they can be part of the Android backup. The list of names hidden for everybody is kept on your device only. Before saved progress from Google Play Games is joined with yours, a copy of the progress on the device is kept there too.</p>
 <p><strong>Google Play Games.</strong> At its start the game tries to sign you in to Google Play Games. You can play without it. When you are signed in:</p>
 <ul>
-<li>your progress, including your chosen player name and the list of your purchases, is saved in your Google Play Games account, so that you can continue on another device,</li>
+<li>your progress, including your chosen player name, the list of your purchases, the list of players you have hidden and the version of the rules you have accepted, is saved in your Google Play Games account, so that you can continue on another device,</li>
 <li>your achievements and the steps towards them are sent to Google Play Games. Who can see them depends on the settings of your Google Play Games profile,</li>
 <li>the game can read your Google Play Games name, to suggest it as your player name (see section 3),</li>
 <li>the software for Google Play Games keeps your profile pictures from there in the private storage of the game on your device, with your Google Play Games player ID in the file name. The game does not show them or send them to anybody,</li>
@@ -38,10 +39,10 @@ li { margin: .4rem 0; } a { color: #0b57d0; overflow-wrap: anywhere; }
 </ul>
 <p>In rooms and on the scoreboard the game uses its own player name, not your Google Play Games profile. Your saved progress and achievements are still sent to Google, belong to your Google Play Games profile and can be seen in other Google products.</p>
 <p>We do not use data from Google Play Games for advertising. If you sign in with another Google account on the same device, the progress of both can be joined. Google's privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
-<p><strong>Android backup.</strong> If the backup of your Android device is switched on, Android may keep a copy of the saved progress, including the list of your purchases, in your own Google account and move it to a new device.</p>
+<p><strong>Android backup.</strong> If the backup of your Android device is switched on, Android may keep a copy of the saved progress, including the list of your purchases, the list of players you have hidden, reports that wait and the random number for reports, in your own Google account and move it to a new device.</p>
 
 <h2>3. Online rooms (Epic Online Services)</h2>
-<p>When you use the multiplayer part or the scoreboard, the game connects to Epic Online Services, run by Epic Games. We use it only for rooms, for races between players and for the scoreboard. This data leaves your device:</p>
+<p>When you use the multiplayer part or the scoreboard, the game connects to Epic Online Services, run by Epic Games. We use it only for rooms, for races between players and for the scoreboard. Before you use them, the game asks you to accept the <a href="https://plutogamestudio.github.io/turbolino-pp/rules.html">rules for names</a>. This data leaves your device:</p>
 <ul>
 <li><strong>A random ID</strong> that Epic creates for this installation, together with the model and the system of your device. It is not linked to an Epic Games account. A short number made from this ID can be shown under your name, so that players with the same name can be told apart. The devices of the other players in a room, and of players who open the scoreboard, receive the full ID; the game shows only the short number.</li>
 <li><strong>Your player name.</strong> You can choose it yourself. If you are signed in to Google Play Games, the game can suggest your name from there; it is not sent to other players before you save it. If you choose no name, the game makes one up. Epic receives the player name when you connect. Everybody in the room can see it, together with the look of your car. The name of the person who opened a room, the track and the number of players are visible in the list of rooms, for private rooms too. Please do not use your real name.</li>
@@ -51,7 +52,7 @@ li { margin: .4rem 0; } a { color: #0b57d0; overflow-wrap: anywhere; }
 <p>There is no chat, no voice, and no sharing of pictures or files. Epic's privacy policy: <a href="https://www.epicgames.com/site/privacypolicy">https://www.epicgames.com/site/privacypolicy</a></p>
 
 <h2>4. Scoreboard (Epic Online Services)</h2>
-<p>The scoreboard shows the best race times for each track. While there are few players, the game fills the list with computer rivals. They have made-up names and times and no short number under the name. You take part only after you have a player name, chosen by you or made up by the game, and have opened the scoreboard once. From then on the game sends to Epic by itself:</p>
+<p>The scoreboard shows the best race times for each track. While there are few players, the game fills the list with computer rivals. They have made-up names, times and short numbers, which exist only on your device and are not sent to anybody. You take part only after you have accepted the rules for names, have a player name, chosen by you or made up by the game, and have opened the scoreboard once. From then on the game sends to Epic by itself:</p>
 <ul>
 <li><strong>your best race time for each track,</strong> from races you drive alone. This includes best times that the game had already kept on your device for the scoreboard before you opened it,</li>
 <li><strong>your player name,</strong> chosen by you or made up by the game, and again when you change it.</li>
@@ -93,16 +94,23 @@ li { margin: .4rem 0; } a { color: #0b57d0; overflow-wrap: anywhere; }
 <p>Cloudflare works for us as the operator of the server. Its privacy policy: <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a></p>
 <p>If Google reports that something you keep was refunded or cancelled, the game takes it away again. Coins you have received stay.</p>
 
-<h2>7. Notifications</h2>
+<h2>7. Reports about names (Cloudflare)</h2>
+<p>If you report the name of another player, the game sends this to our server program at Cloudflare: the random ID and the name of the reported player, the reason you chose, and a random number of your installation, made only for reports. Computer rivals can be hidden too; a report about them is not sent.</p>
+<p>We store the ID, the name, the reason, the time and a check code (hash) of the random number. The check code is used to count each installation only once and to limit how many reports it can send. Your own player name is not sent. Cloudflare receives your IP address, as with every internet connection; our program neither stores nor logs it.</p>
+<p><strong>Hiding is automatic.</strong> Nobody reads the reports one by one. Once a day a program counts how many different installations have reported the same name of the same player. If there are enough, that name is hidden for everybody: other players see two harmless words in its place. Nothing else changes for the reported player, who can go on playing and can choose a new name.</p>
+<p>For this the program makes a list of check codes, each from the ID and the name of a player whose name is hidden. The list holds no names and no IDs, and it is public. The game loads it when you open the rooms or the scoreboard, at most every few hours, and keeps it on your device. It sends nothing about you with this question; Cloudflare receives your IP address here too.</p>
+<p>A daily job deletes reports when they are older than 90 days. The list is made anew every day, so a name disappears from it when too few reports are left. If you think that your name was hidden wrongly, or you want to know or delete what is stored about you, write to us with your player name and its short number.</p>
+
+<h2>8. Notifications</h2>
 <p>If you say yes, the game reminds you of your daily gift, at most once a day. Your device plans these notifications itself. Nothing is sent to us or to anybody else for this. You can switch them off at any time with NOTIFICATIONS in the settings of the game or in the Android settings.</p>
 
-<h2>8. Analytics and ratings</h2>
+<h2>9. Analytics and ratings</h2>
 <p>The game has no analytics or crash reporting service of its own. The services of Google named above collect such data as described there. If you install the game from Google Play, Google may give us summed technical statistics such as installs and crashes.</p>
 <p>The game may sometimes open the rating window of Google Play. What you enter there goes to Google Play and is handled by Google. Rating is optional.</p>
 
-<h2>9. Permissions</h2>
+<h2>10. Permissions</h2>
 <ul>
-<li>Internet, network state and Wi-Fi state: for online rooms, the scoreboard, ads, Google Play Games and the check of purchases.</li>
+<li>Internet, network state and Wi-Fi state: for online rooms, the scoreboard, reports about names, ads, Google Play Games and the check of purchases.</li>
 <li>Purchases through Google Play.</li>
 <li>Notifications: only for the daily gift, and only if you allow it.</li>
 <li>Start with the device: so that a planned gift notification is still there after a restart.</li>
@@ -112,10 +120,10 @@ li { margin: .4rem 0; } a { color: #0b57d0; overflow-wrap: anywhere; }
 </ul>
 <p>The game does not ask for location, camera, microphone, contacts or files.</p>
 
-<h2>10. Children</h2>
+<h2>11. Children</h2>
 <p>Turbolino is made for players aged 13 and over and is not directed at children under 13. We do not knowingly collect data from children under 13. If you believe that a child has used the online rooms or the scoreboard, please contact us.</p>
 
-<h2>11. How long data is kept, and how to delete it</h2>
+<h2>12. How long data is kept, and how to delete it</h2>
 <p><strong>Uninstalling the game deletes only what is on your device.</strong> The rest is kept as follows:</p>
 <ul>
 <li><strong>On your device:</strong> until you uninstall the game or clear its data in the Android settings.</li>
@@ -125,21 +133,22 @@ li { margin: .4rem 0; } a { color: #0b57d0; overflow-wrap: anywhere; }
 <li><strong>Scoreboard:</strong> name and best times stay at Epic without a fixed end date. You can ask us to delete them, see section 4.</li>
 <li><strong>At Epic:</strong> Epic keeps the random ID and the data linked to it according to its own policy. Uninstalling the game removes the link to this ID from your device. A new installation gets a new ID.</li>
 <li><strong>Coin packs on our server:</strong> the entry described in section 6 has no fixed end date. To ask for its deletion, write to us with the order number from your Google Play receipt. The entry itself holds no order number and no name; we need the number to look for it.</li>
+<li><strong>Reports about names:</strong> 90 days on our server. The list of check codes of hidden names is replaced every day. A report that waits on your device stays there until it is sent or you delete the game.</li>
 <li><strong>Payments:</strong> Google keeps its records of your purchases according to its own policy.</li>
 <li><strong>Ads:</strong> Google keeps advertising data according to its own policy. You can delete the advertising ID in the Android settings.</li>
 </ul>
-<p>For questions about your data, or to ask for deletion, write to the address in section 15. Please include your player name and its short number for the scoreboard or the order number for a coin pack. Without them we may be unable to find data that belongs to you.</p>
+<p>For questions about your data, or to ask for deletion, write to the address in section 16. Please include your player name and its short number for the scoreboard or the order number for a coin pack. Without them we may be unable to find data that belongs to you.</p>
 
-<h2>12. Your rights</h2>
+<h2>13. Your rights</h2>
 <p>Depending on where you live, the law can give you the right to see, correct or delete personal data, to object to its use, to withdraw a consent, and to complain to a data protection authority. You can use the contact below for this. For data held by Epic or Google you can also ask them directly.</p>
 
-<h2>13. Security</h2>
+<h2>14. Security</h2>
 <p>Data sent to the ad service, to Google Play Games, to Epic and to our server program is encrypted on the way. The saved game lies in the private storage of the app, which other apps cannot normally read. No method is completely safe, so the game asks for as little as possible.</p>
 
-<h2>14. Changes</h2>
+<h2>15. Changes</h2>
 <p>When this policy changes, the date at the top changes too.</p>
 
-<h2>15. Contact</h2>
+<h2>16. Contact</h2>
 <p>E-mail: <a href="mailto:studio.pluto.game@gmail.com">studio.pluto.game@gmail.com</a></p>
 </body>
 </html>
